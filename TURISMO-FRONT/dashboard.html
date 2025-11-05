@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TPI Turismo — Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 class="section-title">📊 Dashboard</h1>
+
+    <div class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="alojamientos.html">Alojamientos</a>
+      <a href="actividades.html">Actividades</a>
+    </div>
+    
+    <main>
+
+      <!-- KPI CARDS -->
+      <section class="dashboard-kpis">
+        <div class="kpi-card">
+          <h3>Total Reservas</h3>
+          <p id="kpiTotalReservas" class="kpi-value">—</p>
+        </div>
+    
+        <div class="kpi-card">
+          <h3>Ingresos por mes</h3>
+          <p id="kpiIngresosMes" class="kpi-value">—</p>
+        </div>
+    
+        <div class="kpi-card">
+          <h3>Clientes inactivos</h3>
+          <p id="kpiInactivos" class="kpi-value">—</p>
+        </div>
+    
+        <div class="kpi-card">
+          <h3>Noches promedio</h3>
+          <p id="kpiNochesProm" class="kpi-value">—</p>
+        </div>
+      </section>
+    
+      <!-- CHARTS -->
+      <section class="dashboard-charts">
+        <div class="chart-box">
+          <h3>Top 5 destinos por reserva</h3>
+          <canvas id="chartTopDestinos"></canvas>
+        </div>
+    
+        <div class="chart-box">
+          <h3>% por estado</h3>
+          <canvas id="chartEstados"></canvas>
+        </div>
+      </section>
+    
+      <!-- TABLE -->
+      <section class="dashboard-table">
+        <h3>Top destinos</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Destino</th>
+              <th>Reservas</th>
+            </tr>
+          </thead>
+          <tbody id="tbTopDestinos">
+          </tbody>
+        </table>
+      </section>
+    
+    </main>
+    
+    
+    <footer class="footer">
+      © 2025 — Sistema de Gestión de Reservas Turísticas
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/dashboard.js" defer></script>
+
+</body>
+</html>

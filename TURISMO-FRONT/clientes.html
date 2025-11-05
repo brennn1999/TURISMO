@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TPI Turismo — Clientes</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="reservas.html">Reservas</a>
+    </nav>
+    <h1>Clientes</h1>
+  </header>
+
+  <main>
+    <!-- Buscar -->
+    <section>
+      <h2>Buscar clientes</h2>
+      <form id="frmBuscarCliente">
+        <label>Nombre / Razón Social
+          <input type="text" id="cliBuscarNombre" placeholder="Ej: Ana Pérez">
+        </label>
+        <label>Documento (DNI/CUIT)
+          <input type="text" id="cliBuscarDoc" placeholder="Ej: 30111222">
+        </label>
+        <button type="button" id="btnCliBuscar">Buscar</button>
+        <button type="reset" id="btnCliLimpiar">Limpiar</button>
+      </form>
+
+      <table id="tblClientes">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre / Razón Social</th>
+            <th>Documento</th>
+            <th>Email</th>
+            <th>Teléfono</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody><!-- filas por JS más adelante --></tbody>
+      </table>
+    </section>
+
+    <!-- Alta / Edición -->
+    <section>
+      <h2>Nuevo / Editar cliente</h2>
+      <form id="frmCliente">
+        <input type="hidden" id="cliId">
+        <label>Nombre / Razón Social
+          <input type="text" id="cliNombre" required>
+        </label>
+        <label>Documento (DNI/CUIT)
+          <input type="text" id="cliDocumento" required>
+        </label>
+        <label>Email
+          <input type="email" id="cliEmail">
+        </label>
+        <label>Teléfono
+          <input type="tel" id="cliTelefono">
+        </label>
+        <button type="button" id="btnCliGuardar">Guardar</button>
+        <button type="reset" id="btnCliCancelar

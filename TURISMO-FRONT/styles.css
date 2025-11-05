@@ -1,0 +1,567 @@
+/* ==============================
+   ESTILOS GENERALES
+============================== */
+* {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    height: 100%;
+  }
+  
+  body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    background: #fafafa;
+    color: #222;
+    line-height: 1.45;
+  }
+  
+  h1 {
+    margin: 8px 0 16px;
+  }
+  
+  h2, h3 {
+    margin: 0 0 .6rem;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #e3f2ff 0%, #ffe9f4 100%);
+    font-family: "Poppins", sans-serif;
+  }
+  .home-title {
+    text-shadow: 1px 1px 3px rgba(0,0,0,.25);
+  }
+  .dest-highlights {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .dest-card {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    font-weight: 600;
+    transition: transform .3s;
+  }
+  
+  .dest-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  
+  /* ==============================
+     LAYOUT
+  ============================== */
+  header,
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+  
+  section {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 14px;
+    margin: 14px 0;
+  }
+  
+  /* ==============================
+     NAV / MENÚ
+  ============================== */
+  nav a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #ddd;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #fff;
+  }
+  
+  nav a:hover {
+    background: #f0f0f0;
+  }
+  
+  /* ==============================
+     FORMULARIOS
+  ============================== */
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+  }
+  
+  form label {
+    display: flex;
+    flex-direction: column;
+    margin: 8px 12px 8px 0;
+    gap: .35rem;
+  }
+  
+  input,
+  select,
+  button {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+  }
+  
+  button {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  button:hover {
+    background: #f3f3f3;
+  }
+  
+  /* ==============================
+     FILTROS (Dashboard)
+  ============================== */
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(160px, 1fr));
+    gap: .75rem;
+    align-items: end;
+  }
+  
+  /* ==============================
+     TABLAS
+  ============================== */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+  }
+  
+  thead {
+    background: #f7f7f7;
+  }
+  
+  th, td {
+    border: 1px solid #eee;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  tbody tr:hover {
+    background: #fcfcfc;
+  }
+  
+  tfoot td {
+    font-weight: 700;
+  }
+  
+  /* ==============================
+     DASHBOARD LAYOUT
+  ============================== */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  
+  .panel {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fff;
+    padding: 12px;
+  }
+  
+  .panel h3 {
+    margin: 0 0 .5rem;
+    color: #555;
+  }
+  
+  .slot {
+    min-height: 120px;
+    border: 1px dashed #e5e5e5;
+    border-radius: 8px;
+    padding: 8px;
+  }
+  
+  /* Paneles anchos */
+  #kpiIngresos,
+  #kpiInactivos {
+    grid-column: 1 / -1;
+  }
+  
+  /* ==============================
+     RESPONSIVE
+  ============================== */
+  @media (max-width: 1000px) {
+    .filters {
+      grid-template-columns: 1fr 1fr;
+    }
+    .grid {
+      grid-template-columns: 1fr;
+    }
+    #kpiIngresos,
+    #kpiInactivos {
+      grid-column: span 1;
+    }
+  }
+  
+  @media (max-width: 520px) {
+    .filters {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* ===== Responsive ajustes ===== */
+@media (max-width: 520px) {
+  .gallery-item img { height: 140px; }
+  .home-title { font-size: 2rem; }
+}
+
+  /* ====== Portada (home) ====== */
+.home-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 16px;
+  }
+  
+  .home-title {
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin: 8px 0 4px;
+  }
+  
+  .home-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    margin: 0 0 20px;
+  }
+  
+  .home-menu {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 8px;
+  }
+  
+  .home-menu a {
+    text-decoration: none;
+    padding: 10px 18px;
+    background: #ffffffaa;
+    border: 2px solid #0077ff;
+    border-radius: 18px;
+    font-weight: 600;
+    color: #0077ff;
+  }
+  
+  
+  .home-menu a:hover {
+    background: #0077ff;
+    color: white;
+  }
+  
+  
+  /* ====== Galería de imágenes arriba ====== */
+  .home-gallery {                
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 16px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+  }
+  .home-gallery {
+    animation: fadeIn 1s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  
+  .home-gallery img {
+    width: 100%;
+    height: 160px;              
+    object-fit: cover;          
+    border-radius: 12px;
+    transition: transform .28s ease, box-shadow .28s ease;
+    will-change: transform;
+  }
+  
+
+  .home-gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 18px rgba(0,0,0,.25);
+    z-index: 1;
+  }
+  
+  /* galería */
+  .home-wrapper { margin-top: 8px; }
+
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+  
+  .gallery-item span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 6px 0;
+    background: rgba(0,0,0,0.55);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    opacity: 0;
+    transition: opacity .3s ease;
+    border-radius: 0 0 12px 12px;
+  }
+  
+  .gallery-item:hover span {
+    opacity: 1;
+  }
+  
+  .gallery-item img {
+    filter: brightness(1);
+    transition: transform .3s, filter .3s, box-shadow .3s;
+  }
+  
+  .gallery-item:hover img {
+    filter: brightness(.7);
+  }
+
+  /*footer*/
+  .footer {
+  text-align: center;
+  padding: 14px;
+  opacity: .6;
+}
+
+
+/* ==============================
+   Tarjetas FLIP (Home)
+============================== */
+.flip-grid{
+  max-width:1100px; margin:16px auto 8px; padding:0 16px;
+  display:grid; gap:16px;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+}
+.flip{
+  display:block; perspective:1000px; text-decoration:none; color:inherit;
+}
+.flip-inner{
+  position:relative; width:100%; height:220px;
+  transform-style:preserve-3d; transition:transform .6s ease;
+  border-radius:14px; overflow:hidden; box-shadow:0 8px 16px rgba(0,0,0,.08);
+  background:#fff;
+}
+.flip:focus .flip-inner,
+.flip:focus-visible .flip-inner,
+.flip:hover .flip-inner{
+  transform:rotateY(180deg);
+}
+.flip-face{
+  position:absolute; inset:0; backface-visibility:hidden;
+  display:flex; flex-direction:column; justify-content:flex-end;
+  padding:12px; border-radius:14px;
+}
+.flip-front{
+  background:#fff;
+}
+.flip-front img{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  filter:brightness(.9);
+}
+.flip-front h3{
+  position:relative; z-index:1;
+  margin:0; padding:8px 12px; border-radius:10px;
+  background:rgba(255,255,255,.8); backdrop-filter:saturate(140%) blur(2px);
+  font-weight:800;
+}
+.flip-back{
+  transform:rotateY(180deg);
+  background:linear-gradient(135deg,#4BA3E8 0%, #6BA368 100%);
+  color:#fff;
+  align-items:flex-start; justify-content:flex-start; gap:8px;
+  padding:16px 14px;
+}
+.flip-back h3{ margin:0 0 4px; font-weight:800; }
+.flip-back ul{ margin:0 0 8px 16px; padding:0; }
+.flip-back li{ line-height:1.35; }
+.flip-cta{
+  margin-top:auto; font-weight:700; background:#ffffff22; padding:6px 10px; border-radius:8px;
+  border:1px solid #ffffff44;
+}
+
+/* Altura un poco mayor en pantallas grandes */
+@media (min-width: 900px){
+  .flip-inner{ height:260px; }
+}
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard-kpis {
+  max-width: 1100px;
+  margin: 16px auto;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding: 0 16px;
+}
+
+.kpi-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform .25s ease;
+  border: 2px solid #e3e3e3;
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+}
+
+.kpi-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #2F7DC4;
+}
+
+.dashboard-charts {
+  max-width: 1100px;
+  margin: 24px auto;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  padding: 0 16px;
+}
+
+.chart-box {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  padding: 20px;
+}
+
+.chart-placeholder {
+  background: #f3f3f3;
+  border-radius: 12px;
+  height: 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #777;
+  font-weight: 600;
+}
+
+.dashboard-table {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.dashboard-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.dashboard-table tr:nth-child(even) {
+  background: #f8f8f8;
+}
+
+/* ===========================
+   RESUMEN RESERVA
+=========================== */
+
+.resumen-box {
+  max-width: 340px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 20px auto;
+  border: 2px solid #e3e3e3;
+}
+
+.resumen-box h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.resumen-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+.resumen-item.total {
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+@media (min-width: 900px) {
+  .reservas-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .resumen-box {
+    margin: 0;
+  }
+}
+.reservas-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.reservas-formularios {
+  flex: 1;
+}
+
+/* Charts: contenedor con altura fija para evitar “salto” */
+.chart-box {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  padding: 20px;
+  /* altura fija del área del gráfico */
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-box canvas {
+  /* el canvas ocupa el alto disponible del box */
+  flex: 1 1 auto;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+

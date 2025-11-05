@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TPI Turismo — Reservas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="clientes.html">Clientes</a>
+    </nav>
+    <h1>Reservas</h1>
+  </header>
+
+  <main class="reservas-layout">
+    <div class="reservas-formularios">
+    <!-- Filtros -->
+    <section>
+      <h2>Buscar reservas</h2>
+      <form id="frmBuscarReserva">
+        <label>Desde
+          <input type="date" id="resDesde">
+        </label>
+        <label>Hasta
+          <input type="date" id="resHasta">
+        </label>
+        <label>Cliente
+          <select id="resClienteFiltro">
+            <option value="">-- Todos --</option>
+          </select>
+        </label>
+        <label>Estado
+          <select id="resEstadoFiltro">
+            <option value="">-- Todos --</option>
+            <option>Pendiente</option>
+            <option>Confirmada</option>
+            <option>Cancelada</option>
+          </select>
+        </label>
+        <button type="button" id="btnResBuscar">Buscar</button>
+        <button type="button" id="btnResNueva">Nueva reserva</button>
+      </form>
+
+      <table id="tblReservas">
+        <thead>
+          <tr>
+            <th>Nro</th>
+            <th>Fecha</th>
+            <th>Cliente</th>
+            <th>Estado</th>
+            <th>Total</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody><!-- filas por JS más adelante --></tbody>
+      </table>
+    </section>
+
+    <!-- Cabecera de Reserva -->
+    <section>
+      <h2>Reserva (Cabecera)</h2>
+      <form id="frmReserva">
+        <input type="hidden" id="resNro">
+        <label>Fecha
+          <input type="date" id="resFecha" required>
+        </label>
+        <label>Cliente
+          <select id="resCliente" required>
+            <option value="">-- Seleccionar --</option>
+          </select>
+        </label>
+        <label>Estado
+          <select id="resEstado" required>
+            <option>Pendiente</option>
+            <option>Confirmada</option>
+            <option>Cancelada</option>
+          </select>
+        </label>
+        <label>Destino
+          <input type="text" id="resDestino" placeholder="Ej: Bariloche">
+        </label>
+        <label>Noches
+          <input type="number" id="resNoches" min="0" step="1" value="0">
+        </label>
+        <label>Observaciones
+          <input type="text" id="resObs" placeholder="Notas...">
+        </label>
+      </form>
+    </section>
+
+  
+
+    <!-- Detalles -->
+    <section>
+      <h2>Detalles de la reserva</h2>
+
+      <!-- Editor de línea -->
+      <form id="frmDetalleEditor">
+        <input type="hidden" id="detLineaId">
+        <label>Descripción ítem
+          <input type="text" id="detDescripcion" placeholder="Ej: Alojamiento" required>
+        </label>
+        <label>Cantidad
+          <input type="number" id="detCantidad" min="1" step="1" value="1" required>
+        </label>
+        <label>Precio
+          <input type="number" id="detPrecio" min="0" step="0.01" value="0" required>
+        </label>
+        <button type="button" id="btnDetAgregar">Agregar</button>
+        <button type="button" id="btnDetActualizar" disabled>Actualizar</button>
+        <button type="reset" id="btnDetCancelar">Cancelar</button>
+      </form>
+    
+      <!-- Tabla de detalles -->
+      <table id="tblDetalles">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Descripción</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Importe</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody><!-- filas por JS más adelante --></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4" style="text-align:right">Total</td>
+            <td id="resTotal">0.00</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <div style="margin-top:8px">
+        <button type="button" id="btnResGuardar">Guardar reserva</button>
+        <button type="button" id="btnResEliminar" disabled>Eliminar</button>
+        <button type="reset"  id="btnResLimpiar">Limpiar</button>
+      </div>
+    </section>
+    </div>
+    <!-- RESUMEN RESERVA -->
+<aside class="resumen-box">
+    <h2>📄 Resumen</h2>
+  
+    <div class="resumen-item">
+      <strong>Cliente:</strong> <span id="resumenCliente">—</span>
+    </div>
+  
+    <div class="resumen-item">
+      <strong>Destino:</strong> <span id="resumenDestino">—</span>
+    </div>
+  
+    <div class="resumen-item">
+      <strong>Fecha:</strong> <span id="resumenFecha">—</span>
+    </div>
+  
+    <div class="resumen-item">
+      <strong>Noches:</strong> <span id="resumenNoches">—</span>
+    </div>
+  
+    <div class="resumen-item total">
+      <strong>Total:</strong> <span id="resumenTotal">—</span>
+    </div>
+  </aside>
+  </main>
+   <script type="module" src="js/reservas.js"></script>
+
+</body>
+</html>
