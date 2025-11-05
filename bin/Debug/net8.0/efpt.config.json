@@ -1,0 +1,142 @@
+﻿{
+   "CodeGenerationMode": 4,
+   "ContextClassName": "TurismoContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "MinimumProductVersion": "2.6.1130",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Data\\Models",
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "Turismo.API",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[Actividades]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Alojamientos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Categorias_Destinos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Clientes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Contactos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Destinos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Detalles_Factura]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Estados_Reservas]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Facturas]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Itinerarios]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Metodos_Pago]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Paquetes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Promociones]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Redes_Sociales]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Reservas]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Reservas_Actividades]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Tipos_Alojamientos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Tipos_Contactos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Tipos_Documentos]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Tipos_Servicios]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Tipos_Transporte]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Transporte]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[vw_Paquetes_Disponibles]",
+         "ObjectType": 3
+      },
+      {
+         "Name": "[dbo].[sp_ActualizarEstadoReserva]",
+         "ObjectType": 1
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": false,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": true,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": false,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false
+}
